@@ -1,26 +1,16 @@
-# Store (Laravel)
+# Store - مشروع Laravel
 
-Simple online store built with Laravel.
-
-## Features
-- Admin dashboard (Bootstrap 5.2): categories and products (create, list, edit, delete)
-- Eloquent relationship: a Category has many Products, a Product belongs to a Category
-- Pagination in the admin products list
-- Public storefront: carousel, product cards, product details page, and search
-- Authentication with `laravel/ui` (login and register); the `/admin` area requires login
-
-## Setup
-```bash
+## التشغيل
+```
 composer install
-cp .env.example .env
+copy .env.example .env
 php artisan key:generate
-touch database/database.sqlite
-php artisan migrate
-php artisan db:seed --class=StoreSeeder
+php artisan migrate --seed
+npm install
+npm run build
 php artisan serve
 ```
 
-- Storefront: http://127.0.0.1:8000
-- Admin area: http://127.0.0.1:8000/admin
-
-Demo admin account: `admin@example.com` / `admin123`
+## حساب المدير التجريبي
+- Email: admin@example.com
+- Password: 12345678

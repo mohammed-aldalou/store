@@ -39,6 +39,10 @@
                         <a class="nav-link {{ request()->routeIs('admin.products.*') ? 'active fw-bold' : '' }}"
                            href="{{ route('admin.products.index') }}">المنتجات</a>
                     </li>
+                    <li class="nav-item">
+    <a class="nav-link {{ request()->routeIs('admin.orders.*') ? 'active' : '' }}"
+       href="{{ route('admin.orders.index') }}">الطلبات</a>
+</li>
                 </ul>
             </nav>
 
